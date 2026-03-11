@@ -1,0 +1,5 @@
+{
+  "name": "DriftWatch AI",
+  "description": "An AI-powered learning platform with concept drift detection for students and teachers.",
+  "requestFramePermissions": []
+}
